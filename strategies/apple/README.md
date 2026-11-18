@@ -1,12 +1,12 @@
-# passport-apple
+# @passport/apple
 
 Sign in with Apple for [`passport`](https://github.com/shibisty/passport.go), on
-[`passport-oauth2`](https://github.com/shibisty/passport.go-oauth2-strategy). Go package: `apple`.
+[`@passport/oauth2`](https://github.com/shibisty/passport.go-oauth2-strategy). Go package: `apple`.
 
 ## Installation
 
 ```bash
-gtr add github:shibisty/passport.go github:shibisty/passport.go-apple-strategy
+gtr add passport @passport/apple
 ```
 
 ## Usage

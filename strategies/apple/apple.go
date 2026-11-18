@@ -1,5 +1,5 @@
 // Package apple implements Sign in with Apple (OAuth2 + OpenID Connect).
-// gtr package: passport-apple.
+// gtr package: @passport/apple.
 //
 //	s, err := apple.New(apple.Config{
 //	    ServicesID:  "com.example.web",          // the Services ID (client_id)
@@ -37,7 +37,7 @@ import (
 	"time"
 
 	"passport"
-	oauth2 "passport-oauth2"
+	oauth2 "passport/oauth2"
 )
 
 // Apple endpoints.

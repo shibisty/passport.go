@@ -17,7 +17,7 @@ import (
 	"testing"
 	"time"
 
-	"passport-oauth2/oauth2test"
+	"passport/oauth2/oauth2test"
 )
 
 func p8(t *testing.T, key any) string {
