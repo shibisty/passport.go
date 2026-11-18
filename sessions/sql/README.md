@@ -1,4 +1,4 @@
-# passport-session-sql
+# @passport/session-sql
 
 Sessions and refresh tokens of [`passport`](https://github.com/shibisty/passport.go) in a
 database through [`orm`](https://github.com/shibisty/orm.go): MySQL, Postgres, SQLite (and
@@ -7,7 +7,7 @@ the other orm drivers). Go package: `sqlstore`.
 ## Installation
 
 ```bash
-gtr add github:shibisty/passport.go github:shibisty/orm.go github:shibisty/passport.go-sql-session
+gtr add passport github:shibisty/orm.go @passport/session-sql
 ```
 
 `passport` (`^0.1`) and `orm` (`^0.2`) are peer dependencies; add the orm driver of your database.

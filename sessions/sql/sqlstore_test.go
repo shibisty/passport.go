@@ -12,7 +12,7 @@ import (
 	"orm"
 	"orm/schema"
 	"passport"
-	sqlstore "passport-session-sql"
+	sqlstore "passport/session-sql"
 	"passport/refresh"
 	"passport/sessionstoretest"
 )

@@ -1,6 +1,6 @@
 // Package sqlstore keeps passport sessions and refresh tokens in a database
 // through orm: MySQL, Postgres, SQLite, or any orm driver (MongoDB, Redis
-// too). gtr package: passport-session-sql.
+// too). gtr package: @passport/session-sql.
 //
 //	sessions := sqlstore.Sessions(conn, "")    // table passport_sessions
 //	a := passport.New().UseSessionStore(sessions)
