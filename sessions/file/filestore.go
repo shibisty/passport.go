@@ -1,10 +1,10 @@
 // Package filestore implements passport.SessionStore on the file system: one
-// file per session in a directory. gtr package: passport-session-file.
+// file per session in a directory. gtr package: @passport/session-file.
 //
 // It needs no database and keeps sessions across restarts. Several processes
 // on one machine (or on a shared volume) can use the same directory: a session
 // file is written once, atomically, and never changed. For many instances on
-// different machines use passport-session-redis.
+// different machines use passport/session-redis.
 //
 //	sessions, err := filestore.New("var/sessions")
 //	a := passport.New().UseSessionStore(sessions)

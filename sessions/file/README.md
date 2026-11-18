@@ -1,4 +1,4 @@
-# passport-session-file
+# @passport/session-file
 
 `passport.SessionStore` on the file system: one file per session in a directory. No
 database, and sessions survive a restart. The Go package is `filestore`; standard library
@@ -7,20 +7,20 @@ only.
 | Store | When |
 |---|---|
 | `passport/memorystore` | tests, one process, sessions may be lost on restart |
-| `passport-session-file` (this package) | one server (several processes share the directory), no database |
-| [`passport-session-redis`](https://github.com/shibisty/passport.go-redis-session) | several servers |
+| `@passport/session-file` (this package) | one server (several processes share the directory), no database |
+| [`@passport/session-redis`](https://github.com/shibisty/passport.go-redis-session) | several servers |
 
 ## Installation
 
 ```bash
-gtr add github:shibisty/passport.go github:shibisty/passport.go-file-session
+gtr add passport @passport/session-file
 ```
 
 `passport` is a peer dependency (`^0.1`): the application adds it.
 
 ## Usage
 
-Import as `filestore "passport-session-file"` (Go package `filestore`).
+Import as `filestore "passport/session-file"` (Go package `filestore`).
 
 ```go
 sessions, err := filestore.New("var/sessions") // created with mode 0700 if missing
