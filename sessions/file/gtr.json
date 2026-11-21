@@ -1,0 +1,21 @@
+{
+    "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
+    "name": "@passport/session-file",
+    "version": "0.2.1",
+    "description": "passport sessions stored as files",
+    "license": "MIT",
+    "repository": "github:shibisty/passport.go-file-session",
+    "engines": {
+        "go": ">=1.22"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "passport": "^0.2"
+    },
+    "peerDependencies": {
+        "passport": "^0.2"
+    },
+    "scripts": {
+        "test": "go test ./..."
+    }
+}
