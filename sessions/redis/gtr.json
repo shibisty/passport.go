@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
+    "name": "@passport/session-redis",
+    "version": "0.2.2",
+    "license": "MIT",
+    "repository": "github:shibisty/passport.go-redis-session",
+    "engines": {
+        "go": ">=1.22"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "@orm/redis": "^0.2",
+        "orm": "^0.2",
+        "passport": "^0.2"
+    },
+    "peerDependencies": {
+        "orm": ">=0.1 <0.3",
+        "passport": "^0.2"
+    },
+    "scripts": {
+        "test": "go test ./...",
+        "test:integration": "go test -tags integration ./..."
+    }
+}
