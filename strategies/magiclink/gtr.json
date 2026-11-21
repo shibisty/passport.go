@@ -3,7 +3,11 @@
     "name": "@passport/magiclink",
     "version": "0.2.1",
     "license": "MIT",
-    "repository": "github:shibisty/passport.go-magiclink-strategy",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shibisty/passport.go.git",
+        "directory": "strategies/magiclink"
+    },
     "engines": {
         "go": ">=1.22"
     },

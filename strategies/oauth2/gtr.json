@@ -3,7 +3,11 @@
     "name": "@passport/oauth2",
     "version": "0.2.1",
     "license": "MIT",
-    "repository": "github:shibisty/passport.go-oauth2-strategy",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shibisty/passport.go.git",
+        "directory": "strategies/oauth2"
+    },
     "engines": {
         "go": ">=1.22"
     },

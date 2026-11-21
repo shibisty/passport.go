@@ -1,0 +1,26 @@
+{
+    "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
+    "name": "passport-example",
+    "version": "0.0.0",
+    "private": true,
+    "engines": {
+        "go": ">=1.22"
+    },
+    "dependencies": {
+        "orm": "^0.2",
+        "@orm/postgres": "^0.2",
+        "@orm/redis": "^0.2",
+        "passport": "workspace:*",
+        "@passport/facebook": "workspace:*",
+        "@passport/google": "workspace:*",
+        "@passport/local": "workspace:*",
+        "@passport/session-redis": "workspace:*"
+    },
+    "devDependencies": {
+        "@passport/oauth2": "workspace:*"
+    },
+    "scripts": {
+        "start": "go run .",
+        "test": "go test ./..."
+    }
+}

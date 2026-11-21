@@ -4,7 +4,11 @@
     "version": "0.2.1",
     "description": "passport sessions and refresh tokens in a database through orm",
     "license": "MIT",
-    "repository": "github:shibisty/passport.go-sql-session",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shibisty/passport.go.git",
+        "directory": "sessions/sql"
+    },
     "engines": {
         "go": ">=1.22"
     },

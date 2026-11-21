@@ -4,7 +4,11 @@
     "version": "0.2.1",
     "description": "passport sessions stored as files",
     "license": "MIT",
-    "repository": "github:shibisty/passport.go-file-session",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/shibisty/passport.go.git",
+        "directory": "sessions/file"
+    },
     "engines": {
         "go": ">=1.22"
     },

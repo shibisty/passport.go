@@ -1,0 +1,328 @@
+{
+  "lockfileVersion": 1,
+  "packages": {
+    "github.com/bsm/ginkgo/v2": {
+      "version": "v2.12.0",
+      "source": "go",
+      "integrity": "h1:Ny8MWAHyOepLGlLKYmXG4IEkioBysk6GpaRTLC8zwWs=",
+      "goMod": "h1:SwYbGRRDovPVboqFv0tPTcG1sN61LM1Z4ARdbAV9g4c="
+    },
+    "github.com/bsm/gomega": {
+      "version": "v1.27.10",
+      "source": "go",
+      "integrity": "h1:yeMWxP2pV2fG3FgAODIY8EiRE3dy0aeFYt4l7wh6yKA=",
+      "goMod": "h1:JyEr/xRbxbtgWNi8tIEVPUYZ5Dzef52k01W3YH0H+O0="
+    },
+    "github.com/cespare/xxhash/v2": {
+      "version": "v2.2.0",
+      "source": "go",
+      "integrity": "h1:DC2CZ1Ep5Y4k3ZQ899DldepgrayRUGE6BBZ/cd9Cj44=",
+      "goMod": "h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs="
+    },
+    "github.com/creack/pty": {
+      "version": "v1.1.9",
+      "source": "go",
+      "integrity": "h1:uDmaGzcdjhF4i/plgjmEsriH11Y0o7RKapEf/LDaM3w=",
+      "goMod": "h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E="
+    },
+    "github.com/davecgh/go-spew": {
+      "version": "v1.1.1",
+      "source": "go",
+      "integrity": "h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=",
+      "goMod": "h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38="
+    },
+    "github.com/dgryski/go-rendezvous": {
+      "version": "v0.0.0-20200823014737-9f7001d12a5f",
+      "source": "go",
+      "integrity": "h1:lO4WD4F/rVNCu3HqELle0jiPLLBs70cWOduZpkS1E78=",
+      "goMod": "h1:cuUVRXasLTGF7a8hSLbxyZXjz+1KgoB3wDUb6vlszIc="
+    },
+    "github.com/google/go-cmp": {
+      "version": "v0.6.0",
+      "source": "go",
+      "integrity": "h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=",
+      "goMod": "h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY="
+    },
+    "github.com/jackc/pgpassfile": {
+      "version": "v1.0.0",
+      "source": "go",
+      "integrity": "h1:/6Hmqy13Ss2zCq62VdNG8tM1wchn8zjSGOBJ6icpsIM=",
+      "goMod": "h1:CEx0iS5ambNFdcRtxPj5JhEz+xB6uRky5eyVu/W2HEg=",
+      "dependencies": {
+        "github.com/stretchr/testify": "v1.3.0"
+      }
+    },
+    "github.com/jackc/pgservicefile": {
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "source": "go",
+      "integrity": "h1:iCEnooe7UlwOQYpKFhBabPMi4aNAfoODPEFNiAnClxo=",
+      "goMod": "h1:5TJZWKEWniPve33vlWYSoGYefn3gLQRzjfDlhSJ9ZKM=",
+      "dependencies": {
+        "github.com/stretchr/testify": "v1.7.0"
+      }
+    },
+    "github.com/jackc/pgx/v5": {
+      "version": "v5.7.6",
+      "source": "go",
+      "integrity": "h1:rWQc5FwZSPX58r1OQmkuaNicxdmExaEz5A2DO2hUuTk=",
+      "goMod": "h1:aruU7o91Tc2q2cFp5h4uP3f6ztExVpyVv88Xl/8Vl8M=",
+      "dependencies": {
+        "github.com/davecgh/go-spew": "v1.1.1",
+        "github.com/jackc/pgpassfile": "v1.0.0",
+        "github.com/jackc/pgservicefile": "v0.0.0-20240606120523-5a60cdf6a761",
+        "github.com/jackc/puddle/v2": "v2.2.2",
+        "github.com/kr/pretty": "v0.3.0",
+        "github.com/pmezard/go-difflib": "v1.0.0",
+        "github.com/stretchr/testify": "v1.8.1",
+        "golang.org/x/crypto": "v0.37.0",
+        "golang.org/x/sync": "v0.13.0",
+        "golang.org/x/text": "v0.24.0",
+        "gopkg.in/check.v1": "v1.0.0-20201130134442-10cb98267c6c",
+        "gopkg.in/yaml.v3": "v3.0.1"
+      }
+    },
+    "github.com/jackc/puddle/v2": {
+      "version": "v2.2.2",
+      "source": "go",
+      "integrity": "h1:PR8nw+E/1w0GLuRFSmiioY6UooMp6KJv0/61nB7icHo=",
+      "goMod": "h1:vriiEXHvEE654aYKXXjOvZM39qJ0q+azkZFrfEOc3H4=",
+      "dependencies": {
+        "github.com/davecgh/go-spew": "v1.1.1",
+        "github.com/pmezard/go-difflib": "v1.0.0",
+        "github.com/stretchr/testify": "v1.8.1",
+        "golang.org/x/sync": "v0.1.0",
+        "gopkg.in/yaml.v3": "v3.0.1"
+      }
+    },
+    "github.com/kr/pretty": {
+      "version": "v0.3.0",
+      "source": "go",
+      "integrity": "h1:WgNl7dwNpEZ6jJ9k1snq4pZsg7DOEN8hP9Xw0Tsjwk0=",
+      "goMod": "h1:640gp4NfQd8pI5XOwp5fnNeVWj67G7CFk/SaSQn7NBk=",
+      "dependencies": {
+        "github.com/kr/text": "v0.2.0",
+        "github.com/rogpeppe/go-internal": "v1.6.1"
+      }
+    },
+    "github.com/kr/text": {
+      "version": "v0.2.0",
+      "source": "go",
+      "integrity": "h1:5Nx0Ya0ZqY2ygV366QzturHI13Jq95ApcVaJBhpS+AY=",
+      "goMod": "h1:eLer722TekiGuMkidMxC/pM04lWEeraHUUmBw8l2grE=",
+      "dependencies": {
+        "github.com/creack/pty": "v1.1.9"
+      }
+    },
+    "github.com/pmezard/go-difflib": {
+      "version": "v1.0.0",
+      "source": "go",
+      "integrity": "h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=",
+      "goMod": "h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4="
+    },
+    "github.com/redis/go-redis/v9": {
+      "version": "v9.7.3",
+      "source": "go",
+      "integrity": "h1:YpPyAayJV+XErNsatSElgRZZVCwXX9QzkKYNvO7x0wM=",
+      "goMod": "h1:bGUrSggJ9X9GUmZpZNEOQKaANxSGgOEBRltRTZHSvrA=",
+      "dependencies": {
+        "github.com/bsm/ginkgo/v2": "v2.12.0",
+        "github.com/bsm/gomega": "v1.27.10",
+        "github.com/cespare/xxhash/v2": "v2.2.0",
+        "github.com/dgryski/go-rendezvous": "v0.0.0-20200823014737-9f7001d12a5f"
+      }
+    },
+    "github.com/rogpeppe/go-internal": {
+      "version": "v1.6.1",
+      "source": "go",
+      "integrity": "h1:/FiVV8dS/e+YqF2JvO3yXRFbBLTIuSDkuC7aBOAvL+k=",
+      "goMod": "h1:xXDCJY+GAPziupqXw64V24skbSoqbTEfhy4qGm1nDQc=",
+      "dependencies": {
+        "gopkg.in/errgo.v2": "v2.1.0"
+      }
+    },
+    "github.com/stretchr/objx": {
+      "version": "v0.5.0",
+      "source": "go",
+      "integrity": "h1:1zr/of2m5FGMsad5YfcqgdqdWrIhu+EBEJRhR1U7z/c=",
+      "goMod": "h1:Yh+to48EsGEfYuaHDzXPcE3xhTkx73EhmCGUpEOglKo=",
+      "dependencies": {
+        "github.com/stretchr/testify": "v1.8.0"
+      }
+    },
+    "github.com/stretchr/testify": {
+      "version": "v1.8.1",
+      "source": "go",
+      "integrity": "h1:w7B6lhMri9wdJUVmEZPGGhZzrYTPvgJArz7wNPgYKsk=",
+      "goMod": "h1:w2LPCIKwWwSfY2zedu0+kehJoqGctiVI29o6fzry7u4=",
+      "dependencies": {
+        "github.com/davecgh/go-spew": "v1.1.1",
+        "github.com/pmezard/go-difflib": "v1.0.0",
+        "github.com/stretchr/objx": "v0.5.0",
+        "gopkg.in/yaml.v3": "v3.0.1"
+      }
+    },
+    "github.com/yuin/goldmark": {
+      "version": "v1.4.13",
+      "source": "go",
+      "integrity": "h1:fVcFKWvrslecOb/tg+Cc05dkeYx540o0FuFt3nUVDoE=",
+      "goMod": "h1:6yULJ656Px+3vBD8DxQVa3kxgyrAnzto9xy5taEt/CY="
+    },
+    "golang.org/x/crypto": {
+      "version": "v0.37.0",
+      "source": "go",
+      "integrity": "h1:kJNSjF/Xp7kU0iB2Z+9viTPMW4EqqsrywMXLJOOsXSE=",
+      "goMod": "h1:vg+k43peMZ0pUMhYmVAWysMK35e6ioLh3wB8ZCAfbVc=",
+      "dependencies": {
+        "golang.org/x/net": "v0.21.0",
+        "golang.org/x/sys": "v0.32.0",
+        "golang.org/x/term": "v0.31.0",
+        "golang.org/x/text": "v0.24.0"
+      }
+    },
+    "golang.org/x/mod": {
+      "version": "v0.17.0",
+      "source": "go",
+      "integrity": "h1:zY54UmvipHiNd+pm+m0x9KhZ9hl1/7QNMyxXbc6ICqA=",
+      "goMod": "h1:hTbmBsO62+eylJbnUtE2MGJUyE7QWk4xUqPFrRgJ+7c=",
+      "dependencies": {
+        "golang.org/x/tools": "v0.13.0"
+      }
+    },
+    "golang.org/x/net": {
+      "version": "v0.25.0",
+      "source": "go",
+      "integrity": "h1:d/OCCoBEUq33pjydKrGQhw7IlUPI2Oylr+8qLx49kac=",
+      "goMod": "h1:JkAGAh7GEvH74S6FOH42FLoXpXbE/aqXSrIQjXgsiwM=",
+      "dependencies": {
+        "golang.org/x/crypto": "v0.23.0",
+        "golang.org/x/sys": "v0.20.0",
+        "golang.org/x/term": "v0.20.0",
+        "golang.org/x/text": "v0.15.0"
+      }
+    },
+    "golang.org/x/sync": {
+      "version": "v0.13.0",
+      "source": "go",
+      "integrity": "h1:AauUjRAJ9OSnvULf/ARrrVywoJDy0YS2AwQ98I37610=",
+      "goMod": "h1:1dzgHSNfp02xaA81J2MS99Qcpr2w7fw1gpm99rleRqA="
+    },
+    "golang.org/x/sys": {
+      "version": "v0.32.0",
+      "source": "go",
+      "integrity": "h1:s77OFDvIQeibCmezSnk/q6iAfkdiQaJi4VzroCFrN20=",
+      "goMod": "h1:BJP2sWEmIv4KK5OTEluFJCKSidICx8ciO85XgH3Ak8k="
+    },
+    "golang.org/x/telemetry": {
+      "version": "v0.0.0-20240228155512-f48c80bd79b2",
+      "source": "go",
+      "integrity": "h1:IRJeR9r1pYWsHKTRe/IInb7lYvbBVIqOgsX/u0mbOWY=",
+      "goMod": "h1:TeRTkGYfJXctD9OcfyVLyj2J3IxLnKwHJR8f4D8a3YE=",
+      "dependencies": {
+        "golang.org/x/mod": "v0.15.0",
+        "golang.org/x/sync": "v0.6.0",
+        "golang.org/x/sys": "v0.17.0"
+      }
+    },
+    "golang.org/x/term": {
+      "version": "v0.31.0",
+      "source": "go",
+      "integrity": "h1:erwDkOK1Msy6offm1mOgvspSkslFnIGsFnxOKoufg3o=",
+      "goMod": "h1:R4BeIy7D95HzImkxGkTW1UQTtP54tio2RyHz7PwK0aw=",
+      "dependencies": {
+        "golang.org/x/sys": "v0.32.0"
+      }
+    },
+    "golang.org/x/text": {
+      "version": "v0.24.0",
+      "source": "go",
+      "integrity": "h1:dd5Bzh4yt5KYA8f9CJHCP4FB4D51c2c6JvN37xJJkJ0=",
+      "goMod": "h1:L8rBsPeo2pSS+xqN0d5u2ikmjtmoJbDBT1b7nHvFCdU=",
+      "dependencies": {
+        "golang.org/x/mod": "v0.17.0",
+        "golang.org/x/sync": "v0.13.0",
+        "golang.org/x/tools": "v0.21.1-0.20240508182429-e35e4ccd0d2d"
+      }
+    },
+    "golang.org/x/tools": {
+      "version": "v0.21.1-0.20240508182429-e35e4ccd0d2d",
+      "source": "go",
+      "integrity": "h1:vU5i/LfpvrRCpgM/VPfJLg5KjxD3E+hfT1SH+d9zLwg=",
+      "goMod": "h1:aiJjzUbINMkxbQROHiO6hDPo2LHcIPhhQsa9DLh0yGk=",
+      "dependencies": {
+        "github.com/google/go-cmp": "v0.6.0",
+        "github.com/yuin/goldmark": "v1.4.13",
+        "golang.org/x/mod": "v0.17.0",
+        "golang.org/x/net": "v0.25.0",
+        "golang.org/x/sync": "v0.7.0",
+        "golang.org/x/sys": "v0.20.0",
+        "golang.org/x/telemetry": "v0.0.0-20240228155512-f48c80bd79b2"
+      }
+    },
+    "gopkg.in/check.v1": {
+      "version": "v1.0.0-20201130134442-10cb98267c6c",
+      "source": "go",
+      "integrity": "h1:Hei/4ADfdWqJk1ZMxUNpqntNwaWcugrBjAiHlqqRiVk=",
+      "goMod": "h1:JHkPIbrfpd72SG/EVd6muEfDQjcINNoR0C8j2r3qZ4Q=",
+      "dependencies": {
+        "github.com/kr/pretty": "v0.2.1"
+      }
+    },
+    "gopkg.in/errgo.v2": {
+      "version": "v2.1.0",
+      "source": "go",
+      "integrity": "h1:0vLT13EuvQ0hNvakwLuFZ/jYrLp5F3kcWHXdRggjCE8=",
+      "goMod": "h1:hNsd1EY+bozCKY1Ytp96fpM3vjJbqLJn88ws8XvfDNI=",
+      "dependencies": {
+        "github.com/kr/pretty": "v0.1.0",
+        "gopkg.in/check.v1": "v1.0.0-20180628173108-788fd7840127"
+      }
+    },
+    "gopkg.in/yaml.v3": {
+      "version": "v3.0.1",
+      "source": "go",
+      "integrity": "h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=",
+      "goMod": "h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=",
+      "dependencies": {
+        "gopkg.in/check.v1": "v0.0.0-20161208181325-20d25e280405"
+      }
+    },
+    "orm": {
+      "version": "0.2.1",
+      "source": "file:../orm.go/core"
+    },
+    "orm-postgres": {
+      "version": "0.1.0",
+      "source": "github:shibisty/orm.go-postgres-driver",
+      "commit": "177084f317e3b3ff7a64f3fa1ac8491c2c358199",
+      "integrity": "h1:veVi3310UM1+YzNFV1u5+9AHTyU9WYVEqdAP1gI9q3Y=",
+      "dependencies": {
+        "github.com/jackc/pgx/v5": "~5.7.1"
+      }
+    },
+    "orm-redis": {
+      "version": "0.1.0",
+      "source": "github:shibisty/orm.go-redis-driver",
+      "commit": "7fdbc870e3984957d64f3a0da5832aa5b76cab48",
+      "integrity": "h1:+5RbMHwL9mnMkjgisetsXwFaiDqu3btgLU3yPwM04Q4=",
+      "dependencies": {
+        "github.com/redis/go-redis/v9": "~9.7.0"
+      }
+    }
+  },
+  "workspace": [
+    "core",
+    "example",
+    "hash",
+    "sessions/file",
+    "sessions/redis",
+    "sessions/sql",
+    "strategies/apikey",
+    "strategies/apple",
+    "strategies/facebook",
+    "strategies/github",
+    "strategies/google",
+    "strategies/local",
+    "strategies/magiclink",
+    "strategies/oauth2"
+  ]
+}
