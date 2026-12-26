@@ -2,6 +2,7 @@
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/session-redis",
     "version": "0.2.3",
+    "description": "passport sessions in Redis through orm, shared by all instances of an application",
     "license": "MIT",
     "repository": {
         "type": "git",

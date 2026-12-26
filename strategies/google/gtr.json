@@ -2,6 +2,7 @@
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/google",
     "version": "0.2.2",
+    "description": "Login with Google for passport, with the verified state of the email",
     "license": "MIT",
     "repository": {
         "type": "git",
