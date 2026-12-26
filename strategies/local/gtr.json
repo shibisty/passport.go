@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/local",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Email and password login for passport, like passport-local in Node.js",
     "license": "MIT",
     "repository": {
