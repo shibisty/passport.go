@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/apikey",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "API keys for passport: generated with a prefix, stored as a hash, checked by a middleware",
     "license": "MIT",
     "repository": {
