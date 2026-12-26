@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/oauth2",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Login with any OAuth2 or OpenID Connect provider for passport: Authorization Code flow, PKCE, a fake provider for tests",
     "license": "MIT",
     "repository": {
