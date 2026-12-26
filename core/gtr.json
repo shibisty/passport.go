@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "passport",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Authentication for Go in the style of passport.js: one Authenticator, separate strategies, sessions and JWT; standard library only",
     "license": "MIT",
     "repository": {
