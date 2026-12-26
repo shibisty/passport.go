@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/magiclink",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Passwordless login for passport by a link in an email that works once and expires",
     "license": "MIT",
     "repository": {
