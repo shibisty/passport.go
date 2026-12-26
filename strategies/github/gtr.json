@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/shibisty/gtr/main/schema/gtr.schema.json",
     "name": "@passport/github",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Login with GitHub for passport, with the primary verified email; GitHub Enterprise too",
     "license": "MIT",
     "repository": {
